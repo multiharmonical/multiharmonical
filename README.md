@@ -1,4 +1,6 @@
-Updating. . . 
+<h1 align="center">Project Title</h1>
+<p align="center">This is a single centered paragraph.</p>
+
 
 
 </p>
