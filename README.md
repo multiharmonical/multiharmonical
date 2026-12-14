@@ -1,5 +1,5 @@
 <h1 align="center">Multis harmonic</h1>
-<p align="center">Hello ! welcome to my GitHub. I am a minor, and I am taken as of current.</p>
+<p align="center">Hello ! welcome to my GitHub. I am a minor, and I am taken as of current. I both spam follow, and follow back. My current fandoms are Omori,</p>
 
 
 
